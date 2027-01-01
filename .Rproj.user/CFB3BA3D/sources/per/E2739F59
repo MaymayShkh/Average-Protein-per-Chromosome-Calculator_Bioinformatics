@@ -1,0 +1,23 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1777208432096.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "622164064",
+    "id" : "E2739F59",
+    "lastKnownWriteTime" : 1777210685,
+    "last_content_update" : 1777210685699,
+    "path" : "~/MidAlt/man/avgProteinPerCh.Rd",
+    "project_path" : "man/avgProteinPerCh.Rd",
+    "properties" : {
+        "cursorPosition" : "63,53",
+        "scrollLine" : "46",
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_doc"
+}
